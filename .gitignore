@@ -1,0 +1,19 @@
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+
+# Local test / scratch GIF outputs
+test-*.gif
+trimmed-*.gif
+
+# Keep README showcase assets
+!assets/*.gif
+
+# IDE / OS files
+.vs/
+bin/
+obj/
+*.user
+Thumbs.db
+desktop.ini
