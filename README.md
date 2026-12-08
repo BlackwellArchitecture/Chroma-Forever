@@ -12,7 +12,7 @@ Chroma Forever removes green, blue, magenta, or custom solid backgrounds from sc
 
 ## Demo
 
-![Chroma Forever UI playing a detected seamless loop](assets/demo.gif)
+![Chroma Forever UI playing a detected seamless loop](assets/chroma-forever-demo.gif)
 
 ### Sample Transparent Loop Outputs
 
